@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital</title>
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="top-left">
+                <i class="fas fa-ambulance"></i> <span>24/7 EMERGENCY: +977 1 4100000</span>
+                <span class="separator">|</span>
+                <i class="fas fa-phone-alt"></i> <span>+977 1 4222333</span>
+            </div>
+            <div class="top-right">
+                <i class="far fa-envelope"></i> <span>info@hospital.np</span>
+                <span class="separator">|</span>
+                <i class="far fa-clock"></i> <span>OPD: 8AM – 8PM</span>
+                <span class="separator">|</span>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HEADER / NAVBAR (sticky) ===== -->
+    <header id="navbar">
+        <div class="container nav-container">
+            <div class="logo-area">
+                <i class="fas fa-hospital-alt fa-2x logo-icon"></i>
+                <div class="hospital-title">
+                    <h1>Name Hospital</h1>
+                </div>
+            </div>
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#leadership">Leadership</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#departments">Departments</a></li>
+                    <li><a href="#opd-specialties">OPD Specialties</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                    <li><a href="#media">Media & Updates</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h2>Compassionate Care <br><span>With Comfort</span></h2>
+                <p>Hospital provides world‑class healthcare with a human touch. From emergency to rehabilitation, we are here for you and your family.</p>
+                <div class="hero-buttons">
+                    <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+                    <a href="#contact" class="btn btn-outline">Emergency Contact</a>
+                    <a href="#services" class="btn btn-text">View Services <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="trust-badges">
+                    <span><i class="fas fa-check-circle"></i> 100+ Beds</span>
+                    <span><i class="fas fa-check-circle"></i> 50+ Specialists</span>
+                    <span><i class="fas fa-check-circle"></i> 24/7 Lab</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Medical team in operation theatre">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== QUICK HIGHLIGHTS / TRUST SECTION ===== -->
+    <section class="highlights">
+        <div class="container highlights-grid">
+            <div class="highlight-card"><i class="fas fa-clock"></i> 24/7 Emergency</div>
+            <div class="highlight-card"><i class="fas fa-user-md"></i> Qualified Specialists</div>
+            <div class="highlight-card"><i class="fas fa-microscope"></i> Modern Equipment</div>
+            <div class="highlight-card"><i class="fas fa-file-medical-alt"></i> Digital Lab Reports</div>
+            <div class="highlight-card"><i class="fas fa-ambulance"></i> Ambulance Support</div>
+            <div class="highlight-card"><i class="fas fa-heartbeat"></i> Patient‑Centered Care</div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT HOSPITAL SECTION (image removed) ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content" style="max-width: 900px; margin: 0 auto;">
+                <h2>About Hospital</h2>
+                <p>Founded in (date), Hospital  has grown into a premier healthcare institution in Nepal. Our mission is to deliver affordable, high‑quality medical care with compassion and integrity.</p>
+                <p><strong>Mission:</strong> To heal with excellence and empathy. <br>
+                <strong>Vision:</strong> A healthy Nepal through accessible and innovative healthcare.</p>
+                <div class="stats">
+                    <div class="stat-item"><span class="counter" data-target="100">0</span>+ Beds</div>
+                    <div class="stat-item"><span class="counter" data-target="25">0</span>+ Specialties</div>
+                    <div class="stat-item"><span class="counter" data-target="70">0</span>+ Doctors</div>
+                    <div class="stat-item"><span class="counter" data-target="24">0</span>/7 Emergency</div>
+                    <div class="stat-item"><span class="counter" data-target="30000">0</span>+ Happy Patients</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LEADERSHIP TEAM SECTION ===== -->
+    <section id="leadership" class="leadership">
+        <div class="container">
+            <h2 class="section-title">Our Leadership</h2>
+            <div class="leadership-grid">
+                <div class="leader-card">
+                    <img src="#"  alt="Chairman">
+                    <h3>Mr. Gopal K. Shrestha</h3>
+                    <p class="title">Chairman</p>
+                    <p class="desc">Visionary leader with 30+ years in healthcare administration.</p>
+                </div>
+                <div class="leader-card">
+                    <img src="#"  alt="CEO">
+                    <h3>Mrs. Meera Thapa</h3>
+                    <p class="title">Chief Executive Officer</p>
+                    <p class="desc">Former WHO advisor, dedicated to patient safety and innovation.</p>
+                </div>
+                <div class="leader-card">
+                    <img src="#"  alt="MD">
+                    <h3>Dr. Rajesh Poudel</h3>
+                    <p class="title">Medical Director</p>
+                    <p class="desc">Leading clinical excellence and research initiatives.</p>
+                </div>
+                <div class="leader-card">
+                    <img src="#"  alt="Matron">
+                    <h3>Ms. Sita Gurung</h3>
+                    <p class="title">Matron / Chief Nursing Officer</p>
+                    <p class="desc">25 years of experience in critical care and nursing management.</p>
+                </div>
+                <div class="leader-card">
+                    <img src="#" alt="HR">
+                    <h3>Mr. Ramesh Adhikari</h3>
+                    <p class="title">Head of Human Resources</p>
+                    <p class="desc">Fostering a culture of compassion and professional growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card"><i class="fas fa-ambulance"></i><h3>24 Hour Emergency</h3></div>
+                <div class="service-card"><i class="fas fa-heartbeat"></i><h3>ICU / Critical Care</h3></div>
+                <div class="service-card"><i class="fas fa-flask"></i><h3>Pathology / Lab</h3></div>
+                <div class="service-card"><i class="fas fa-x-ray"></i><h3>Radiology / Imaging</h3></div>
+                <div class="service-card"><i class="fas fa-pills"></i><h3>Pharmacy</h3></div>
+                <div class="service-card"><i class="fas fa-bone"></i><h3>Trauma Care</h3></div>
+                <div class="service-card"><i class="fas fa-lungs"></i><h3>Orthopedics</h3></div>
+                <div class="service-card"><i class="fas fa-heart"></i><h3>Preventive Checkup</h3></div>
+                <div class="service-card"><i class="fas fa-user"></i><h3>Geriatric Care</h3></div>
+                <div class="service-card"><i class="fas fa-shield-alt"></i><h3>Insurance Support</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DEPARTMENTS SECTION (with Dialysis) ===== -->
+    <section id="departments" class="departments">
+        <div class="container">
+            <h2 class="section-title">Departments</h2>
+            <div class="dept-grid">
+                <div class="dept-card"><i class="fas fa-stethoscope"></i> General Medicine</div>
+                <div class="dept-card"><i class="fas fa-heart"></i> Cardiology</div>
+                <div class="dept-card"><i class="fas fa-bone"></i> Orthopedics</div>
+                <div class="dept-card"><i class="fas fa-child"></i> Pediatrics</div>
+                <div class="dept-card"><i class="fas fa-female"></i> Gynecology</div>
+                <div class="dept-card"><i class="fas fa-brain"></i> Neurology</div>
+                <div class="dept-card"><i class="fas fa-allergies"></i> Dermatology</div>
+                <div class="dept-card"><i class="fas fa-stomach"></i> Gastroenterology</div>
+                <div class="dept-card"><i class="fas fa-x-ray"></i> Radiology</div>
+                <div class="dept-card"><i class="fas fa-bolt"></i> Emergency Medicine</div>
+                <div class="dept-card"><i class="fas fa-droplet"></i> Dialysis</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SPECIALIST OPD SERVICES (with distinct icons) ===== -->
+    <section id="opd-specialties" class="opd-specialties">
+        <div class="container">
+            <h2 class="section-title">Specialist OPD Services</h2>
+            <div class="opd-grid">
+                <div class="opd-card"><i class="fas fa-stethoscope"></i> Internal Medicine</div>
+                <div class="opd-card"><i class="fas fa-cut"></i> General Surgery</div>
+                <div class="opd-card"><i class="fas fa-bone"></i> Orthopedics</div>
+                <div class="opd-card"><i class="fas fa-female"></i> Obstetrics & Gynaecology</div>
+                <div class="opd-card"><i class="fas fa-child"></i> Pediatrics</div>
+                <div class="opd-card"><i class="fa-solid fa-heart-pulse"></i>Nephrology and Urology</div>
+                <div class="opd-card"><i class="fas fa-heart"></i> Cardiology</div>
+                <div class="opd-card"><i class="fas fa-lungs"></i> Pulmonary Diseases</div>
+                <div class="opd-card"><i class="fas fa-ear-deaf"></i> Ear, Nose, Throat (ENT)</div>
+                <div class="opd-card"><i class="fas fa-allergies"></i> Dermatology</div>
+                <div class="opd-card"><i class="fas fa-brain"></i> Psychiatry</div>
+                <div class="opd-card"><i class="fas fa-bone"></i> Rheumatology</div>
+                <div class="opd-card"><i class="fas fa-tint"></i> Hematology</div>
+                <div class="opd-card"><i class="fas fa-dna"></i> Endocrinology</div>
+                <div class="opd-card"><i class="fas fa-wheelchair"></i> Physiotherapy</div>
+                <div class="opd-card"><i class="fas fa-tooth"></i> Dentistry</div>
+                <div class="opd-card"><i class="fas fa-eye"></i> Ophthalmology</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DOCTORS SECTION (10 doctors) ===== -->
+    <section id="doctors" class="doctors">
+        <div class="container">
+            <h2 class="section-title">Our Specialists</h2>
+            <div class="doctor-grid">
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. A. Shrestha">
+                    <h3>Dr. Anju Shrestha</h3>
+                    <p>Cardiologist | 15+ yrs</p>
+                    <span>Mon–Fri, 9AM–2PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#" alt="Dr. R. KC">
+                    <h3>Dr. Ramesh KC</h3>
+                    <p>Orthopedic Surgeon | 12+ yrs</p>
+                    <span>Mon–Sat, 10AM–4PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. S. Thapa">
+                    <h3>Dr. Sunita Thapa</h3>
+                    <p>Pediatrician | 10+ yrs</p>
+                    <span>Mon–Fri, 8AM–12PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. P. Adhikari">
+                    <h3>Dr. Pradeep Adhikari</h3>
+                    <p>Neurologist | 18+ yrs</p>
+                    <span>Wed & Fri, 2PM–6PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. B. Sharma">
+                    <h3>Dr. Bikash Sharma</h3>
+                    <p>Gastroenterologist | 14+ yrs</p>
+                    <span>Mon, Wed, Fri 11AM–3PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. N. Gurung">
+                    <h3>Dr. Nirmala Gurung</h3>
+                    <p>Dermatologist | 9+ yrs</p>
+                    <span>Tue, Thu, Sat 10AM–2PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. S. Rai">
+                    <h3>Dr. Sanjay Rai</h3>
+                    <p>Nephrologist | 11+ yrs</p>
+                    <span>Mon–Fri, 9AM–1PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. P. Thapa">
+                    <h3>Dr. Pooja Thapa</h3>
+                    <p>Gynecologist | 16+ yrs</p>
+                    <span>Mon, Wed, Fri 2PM–6PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. A. Basnet">
+                    <h3>Dr. Aakash Basnet</h3>
+                    <p>Pulmonologist | 13+ yrs</p>
+                    <span>Tue, Thu 9AM–12PM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+                <div class="doctor-card">
+                    <img src="#"  alt="Dr. R. Karki">
+                    <h3>Dr. Roshan Karki</h3>
+                    <p>Endocrinologist | 10+ yrs</p>
+                    <span>Mon–Fri, 8AM–11AM</span>
+                    <a href="#appointment" class="btn-small">Book Now</a>
+                </div>
+            </div>
+            <div class="text-center"><a href="#doctors" class="btn btn-secondary">View All Doctors</a></div>
+        </div>
+    </section>
+
+    <!-- ===== CENTRES OF EXCELLENCE ===== -->
+    <section id="centres" class="centres">
+        <div class="container">
+            <h2 class="section-title">Centres of Excellence</h2>
+            <div class="centres-grid">
+                <span>Cardiology</span> <span>Spine Surgery</span> <span>Orthopedic Care</span> <span>Diabetes & Endocrinology</span>
+                <span>Neurology & Neurosurgery</span> <span>Gastroenterology</span> <span>Critical Care</span> <span>Bariatric Surgery</span>
+                <span>Preventive Medicine</span> <span>Emergency Care</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FACILITIES SECTION ===== -->
+    <section class="facilities">
+        <div class="container">
+            <h2 class="section-title">Facilities & Infrastructure</h2>
+            <div class="facilities-grid">
+                <div class="facility"><i class="fas fa-building"></i> Earthquake‑resistant building</div>
+                <div class="facility"><i class="fas fa-cut"></i> Modular OT</div>
+                <div class="facility"><i class="fas fa-map-pin"></i> Easy access location</div>
+                <div class="facility"><i class="fas fa-baby"></i> ICU & NICU</div>
+                <div class="facility"><i class="fas fa-bed"></i> Private rooms</div>
+                <div class="facility"><i class="fas fa-parking"></i> Parking</div>
+                <div class="facility"><i class="fas fa-utensils"></i> Cafeteria</div>
+                <div class="facility"><i class="fas fa-file-invoice"></i> Insurance assistance</div>
+                <div class="facility"><i class="fas fa-laptop"></i> Digital registration</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REPORTS / QUICK ACCESS ===== -->
+    <section id="reports" class="quick-access">
+        <div class="container">
+            <h2 class="section-title">Quick Access</h2>
+            <div class="quick-grid">
+                <a href="#appointment" class="quick-card"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+                <a href="#" class="quick-card"><i class="fas fa-file-medical"></i> Check Lab Reports</a>
+                <a href="#" class="quick-card"><i class="fas fa-flask"></i> Check Investigation</a>
+                <a href="#" class="quick-card"><i class="fas fa-prescription"></i> Prescription Access</a>
+                <a href="#contact" class="quick-card"><i class="fas fa-question-circle"></i> Make Enquiry</a>
+                <a href="#" class="quick-card"><i class="fas fa-comment"></i> Give Feedback</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APPOINTMENT FORM SECTION ===== -->
+    <section id="appointment" class="appointment">
+        <div class="container">
+            <h2 class="section-title">Book an Appointment</h2>
+            <?php
+                $appointment_success = '';
+                $appointment_error = '';
+                if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['appointment_submit'])) {
+                    $name = trim(htmlspecialchars($_POST['name'] ?? ''));
+                    $phone = trim(htmlspecialchars($_POST['phone'] ?? ''));
+                    $email = filter_var($_POST['email'] ?? '', FILTER_SANITIZE_EMAIL);
+                    $gender = $_POST['gender'] ?? '';
+                    $date = $_POST['date'] ?? '';
+                    $dept = $_POST['department'] ?? '';
+                    $doctor = $_POST['doctor'] ?? '';
+                    $message = trim(htmlspecialchars($_POST['message'] ?? ''));
+
+                    if (empty($name) || empty($phone) || empty($email) || empty($date) || empty($dept)) {
+                        $appointment_error = 'Please fill all required fields.';
+                    } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+                        $appointment_error = 'Invalid email format.';
+                    } else {
+                        // In real app, save to DB or send email
+                        $appointment_success = 'Appointment request received. We will contact you shortly.';
+                    }
+                }
+            ?>
+            <?php if ($appointment_success): ?><div class="alert success"><?= $appointment_success ?></div><?php endif; ?>
+            <?php if ($appointment_error): ?><div class="alert error"><?= $appointment_error ?></div><?php endif; ?>
+            <form method="POST" action="" id="appointmentForm" class="appointment-form">
+                <input type="hidden" name="appointment_submit" value="1">
+                <div class="form-row">
+                    <input type="text" name="name" placeholder="Full Name *" required>
+                    <input type="tel" name="phone" placeholder="Phone Number *" required>
+                </div>
+                <div class="form-row">
+                    <input type="email" name="email" placeholder="Email *" required>
+                    <select name="gender">
+                        <option value="">Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <input type="date" name="date" required>
+                    <select name="department" required>
+                        <option value="">Select Department</option>
+                        <option>Cardiology</option>
+                        <option>Orthopedics</option>
+                        <option>Pediatrics</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <select name="doctor">
+                        <option value="">Preferred Doctor (optional)</option>
+                        <option>Dr. Anju Shrestha</option>
+                        <option>Dr. Ramesh KC</option>
+                        <option>Dr. Sunita Thapa</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <textarea name="message" placeholder="Symptoms / Message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Request Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Our Patients, Their Stories</h2>
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <p>"The cardiac care I received saved my life. Dr. Shrestha and the team were exceptional."</p>
+                        <h4>– Rajendra Sharma</h4>
+                        <span>Cardiology, 2024</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"My daughter’s emergency surgery went smoothly. Grateful for the pediatric ICU."</p>
+                        <h4>– Sita Rai</h4>
+                        <span>Pediatric Surgery</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Clean facilities, friendly staff, and modern equipment. I recommend Himalayan Hospital."</p>
+                        <h4>– Krishna Poudel</h4>
+                        <span>Orthopedic Patient</span>
+                    </div>
+                </div>
+                <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ SECTION (accordion) ===== -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">How do I book an appointment? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">You can book online using the form above, or call our appointment desk at +977 1 4222333.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Is emergency service available 24/7? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">Yes, our emergency department is open 24 hours, 365 days. Ambulance: +977 1 4111999.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How can I access my lab report? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">Digital reports are sent via SMS and email. You can also download from our patient portal.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MEDIA & UPDATES SECTION (with working buttons) ===== -->
+    <section id="media" class="media-updates">
+        <div class="container">
+            <h2 class="section-title">Media & Updates</h2>
+            <div class="media-grid">
+                <!-- Photo Gallery -->
+                <div class="media-card">
+                    <i class="fas fa-camera-retro"></i>
+                    <h3>Photo Gallery</h3>
+                    <div class="media-thumbs">
+                        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Camp">
+                        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Facility">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Team">
+                    </div>
+                    <a href="#media" class="btn-small">View all photos</a>
+                </div>
+                <!-- Videos -->
+                <div class="media-card">
+                    <i class="fas fa-video"></i>
+                    <h3>Videos</h3>
+                    <div class="media-thumbs">
+                        <img src="https://img.youtube.com/vi/3f3K2s5vFmY/0.jpg" alt="Video thumbnail">
+                        <img src="https://img.youtube.com/vi/8N_tupPBtWQ/0.jpg" alt="Video thumbnail">
+                        <img src="https://img.youtube.com/vi/6ZfuNTqbHE8/0.jpg" alt="Video thumbnail">
+                    </div>
+                    <a href="#media" class="btn-small">Watch more</a>
+                </div>
+                <!-- Announcements -->
+                <div class="media-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Announcements</h3>
+                    <ul class="announce-list">
+                        <li><i class="fas fa-briefcase"></i> Vacancy: Staff Nurse – apply by 15 May</li>
+                        <li><i class="fas fa-calendar-alt"></i> Free Health Camp at Boudha – 20 May</li>
+                        <li><i class="fas fa-trophy"></i> Achieved NABH accreditation 2025</li>
+                        <li><i class="fas fa-syringe"></i> COVID booster camp every Saturday</li>
+                    </ul>
+                    <a href="#media" class="btn-small">All updates</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Kupondole, Lalitpur, Nepal</p>
+                    <p><i class="fas fa-ambulance"></i> Ambulance: +977 1 4111999</p>
+                    <p><i class="fas fa-phone-alt"></i> Main: +977 1 4222333</p>
+                    <p><i class="far fa-envelope"></i> info@himalayanhospital.edu.np</p>
+                    <p><i class="far fa-clock"></i> OPD: 8AM–8PM | 24/7 Emergency</p>
+                    <div class="map-placeholder">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.7453289129877!2d85.3168593150618!3d27.68992528279879!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a5d2f7e1c9%3A0x8e7b3d6f7c1b9f0!2sPatan%20Hospital!5e0!3m2!1sen!2snp!4v1610000000000" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <?php
+                        $contact_success = '';
+                        $contact_error = '';
+                        if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
+                            $cname = trim(htmlspecialchars($_POST['cname'] ?? ''));
+                            $cphone = trim(htmlspecialchars($_POST['cphone'] ?? ''));
+                            $cemail = filter_var($_POST['cemail'] ?? '', FILTER_SANITIZE_EMAIL);
+                            $subject = trim(htmlspecialchars($_POST['subject'] ?? ''));
+                            $cmessage = trim(htmlspecialchars($_POST['cmessage'] ?? ''));
+
+                            if (empty($cname) || empty($cemail) || empty($cmessage)) {
+                                $contact_error = 'Name, email and message are required.';
+                            } elseif (!filter_var($cemail, FILTER_VALIDATE_EMAIL)) {
+                                $contact_error = 'Invalid email.';
+                            } else {
+                                $contact_success = 'Thank you for contacting us. We will reply soon.';
+                            }
+                        }
+                    ?>
+                    <?php if ($contact_success): ?><div class="alert success"><?= $contact_success ?></div><?php endif; ?>
+                    <?php if ($contact_error): ?><div class="alert error"><?= $contact_error ?></div><?php endif; ?>
+                    <form method="POST" id="contactForm">
+                        <input type="hidden" name="contact_submit" value="1">
+                        <input type="text" name="cname" placeholder="Your Name *" required>
+                        <input type="tel" name="cphone" placeholder="Phone Number">
+                        <input type="email" name="cemail" placeholder="Email *" required>
+                        <input type="text" name="subject" placeholder="Subject">
+                        <textarea name="cmessage" placeholder="Your Message *" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>ACADEMICS AND RESEARCH</h4>
+                    <ul>
+                        <li><a href="#">Lorem, ipsum dolor sit amet consectetur</a></li>
+                        <li><a href="#">Lorem, ipsum dolor sit amet consectetur</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>QUICK LINKS</h4>
+                    <ul>
+                        <li><a href="#">Find a doctor</a></li>
+                        <li><a href="#">Book an Appointment</a></li>
+                        <li><a href="#">Check my report</a></li>
+                        <li><a href="#">Make an Enquiry</a></li>
+                        <li><a href="#">Feedback</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>LEARN MORE</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Location</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>CONNECT</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col highlight">
+                    <p class="call-us"><i class="fas fa-phone-alt"></i> +977 1 4100000</p>
+                    <h4>FOLLOW US</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="bottom-links">
+                    <span>INTERNATIONAL</span> <a href="#">International Patient</a>
+                </div>
+                <div class="bottom-links">
+                    <span>JOIN OUR TEAM</span> <a href="#">Careers</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 ------- Hospital. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" title="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
